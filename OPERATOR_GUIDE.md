@@ -1,24 +1,5 @@
 # Operator Guide - Celestia Rebalancer
 
-**Quick Start**: This tool **automatically creates** all transactions for you. You just need to **review** and **sign** them.
-
-## What This Tool Does
-
-✅ **Parses** incoming Hyperlane transfers
-✅ **Creates** unsigned transactions automatically
-✅ **Verifies** everything matches
-❌ You **DON'T** manually create anything - the tool does it all!
-
-## Your Role as Operator
-
-1. **Run** the tool commands
-2. **Review** the output
-3. **Sign** the transaction (with your multisig key)
-4. **Broadcast** to the network
-
-That's it! The tool handles all the complex Hyperlane message construction.
-
----
 
 ## Installation
 
@@ -421,19 +402,6 @@ Error: token ID must be exactly 32 bytes, got 16 bytes
 
 ---
 
-## Security Best Practices
-
-1. ✅ **Always use whitelist** in production (`--config config.json`)
-2. ✅ **Always verify** before signing
-3. ✅ **Review routes.json** manually before generating
-4. ✅ **Use hardware wallets** for multisig keys
-5. ✅ **Test on testnet first** with small amounts
-6. ✅ **Keep logs** of all operations
-7. ✅ **Monitor Hyperlane delivery** after broadcast
-8. ✅ **Regular audits** of multisig balance
-
----
-
 ## What You Need to Know
 
 ### Custom Hook Metadata Format
@@ -448,31 +416,3 @@ Users send funds via Hyperlane `MsgRemoteTransfer` with routing info in `custom_
   "amount": "10000000"
 }
 ```
-
-**You don't need to construct this** - the tool extracts it automatically from incoming transfers!
-
-### Common Domain IDs
-
-| Chain | Domain ID |
-|-------|-----------|
-| Ethereum | 1 |
-| Polygon | 137 |
-| Arbitrum | 42161 |
-| Optimism | 10 |
-| Eden | 2340 |
-| Celestia | 69420 |
-
----
-
-## Support
-
-- **GitHub Issues**: https://github.com/celestiaorg/celestia-rebalancer/issues
-- **Documentation**: See other `.md` files in this repo
-- **Celestia Discord**: https://discord.gg/celestiacommunity
-
----
-
-**Remember**: This tool does all the hard work. You just review, sign, and broadcast! 🚀
-
-**Version**: 1.1.0
-**Last Updated**: 2025-11-13

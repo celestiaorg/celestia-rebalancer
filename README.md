@@ -1,6 +1,6 @@
 # Celestia Rebalancer
 
-A CLI tool for managing Hyperlane multisig rebalancing on Celestia.
+A CLI tool for managing Celestia multisig rebalancing.
 
 ## Overview
 

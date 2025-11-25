@@ -15,8 +15,8 @@ import (
 func main() {
 	rootCmd := &cobra.Command{
 		Use:   "celestia-rebalancer",
-		Short: "CLI tool for managing Hyperlane multisig rebalancing on Celestia",
-		Long: `celestia-rebalancer helps automate the Hyperlane rebalancing process by:
+		Short: "CLI tool for managing Celestia multisig rebalancing",
+		Long: `celestia-rebalancer helps automate the Celestia rebalancing process by:
   1. Parsing incoming transactions to extract routing information
   2. Generating multisig transactions for Hyperlane MsgRemoteTransfer
   3. Verifying that transactions match the intended routes`,
